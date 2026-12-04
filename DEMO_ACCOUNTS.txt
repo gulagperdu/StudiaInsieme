@@ -1,0 +1,9 @@
+Account di demo di StudiaInsieme (file locale, NON condividerlo)
+Scuola: Liceo Tecnologico Jean Moulin   Classi: TSTI2D2 (terminale), 1STI2D1 (prima)
+
+professore utente: prof_conti     email: marta.conti@studiainsieme.test         password: TieU86G7mm9Z
+studente   utente: Giulia_Ferri   email: giulia.ferri@studiainsieme.test        password: aXJFtWDSJBs-
+studente   utente: Marco_Bellini  email: marco.bellini@studiainsieme.test       password: ieSVkKsFDoqE
+studente   utente: Sara_Moretti   email: sara.moretti@studiainsieme.test        password: bGU-ZcXz5I4I
+studente   utente: Luca_Greco     email: luca.greco@studiainsieme.test          password: nkvSaqYFuIMo
+studente   utente: Elena_Costa    email: elena.costa@studiainsieme.test         password: 0sD_PVbDfmjX
